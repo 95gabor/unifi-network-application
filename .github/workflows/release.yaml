@@ -24,6 +24,8 @@ jobs:
           python-version: '3.x'
 
       - uses: gabe565/setup-helm-docs-action@d5c35bdc9133cfbea3b671acadf50a29029e87c2 # v1.0.4
+        with:
+          version: v1.15.1 # keep in sync with the helm-docs rev in .pre-commit-config.yaml
 
       - uses: pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd # v3.0.1
 
