@@ -1,6 +1,6 @@
 # unifi-network-application
 
-![Version: 0.5.2](https://img.shields.io/badge/Version-0.5.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 10.6.109](https://img.shields.io/badge/AppVersion-10.6.109-informational?style=flat-square)
+![Version: 0.5.3](https://img.shields.io/badge/Version-0.5.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 10.6.109](https://img.shields.io/badge/AppVersion-10.6.109-informational?style=flat-square)
 
 A Helm chart for Kubernetes
 
@@ -19,7 +19,7 @@ A Helm chart for Kubernetes
 | additionalVolumes | list | `[]` |  |
 | affinity | object | `{}` |  |
 | fullnameOverride | string | `""` |  |
-| image.digest | string | `"sha256:f513921ea25fc33a2a56f28a8d2111aeeba3dac1ab5e4eb72827b8d81351c988"` |  |
+| image.digest | string | `"sha256:a353d997851307c29c86e2b9758c66f53711e18b6c1e8da7a3c2d4f6a1a1ac7d"` |  |
 | image.pullPolicy | string | `"IfNotPresent"` |  |
 | image.repository | string | `"linuxserver/unifi-network-application"` |  |
 | image.tag | string | `""` |  |
