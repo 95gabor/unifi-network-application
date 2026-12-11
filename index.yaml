@@ -3,6 +3,21 @@ entries:
   unifi-network-application:
   - apiVersion: v2
     appVersion: 10.6.109
+    created: "2026-12-11T07:48:47.086928634Z"
+    description: A Helm chart for Kubernetes
+    digest: ee075c04674be2af126a73489082ac083ff6a7ece349f49501317bc283d5f9e0
+    maintainers:
+    - email: bpetrikovics@gmail.com
+      name: Balazs Petrikovics
+    - email: 95gabor@gmail.com
+      name: Gabor Pichner
+    name: unifi-network-application
+    type: application
+    urls:
+    - https://github.com/95gabor/unifi-network-application/releases/download/unifi-network-application-0.5.3/unifi-network-application-0.5.3.tgz
+    version: 0.5.3
+  - apiVersion: v2
+    appVersion: 10.6.109
     created: "2026-12-03T09:07:10.246767561Z"
     description: A Helm chart for Kubernetes
     digest: 3bd76dc877381a88e2fe7970dd69fa9647529a289899b6013cdf64c6810efb0a
@@ -340,4 +355,4 @@ entries:
     urls:
     - https://github.com/95gabor/unifi-network-application/releases/download/unifi-network-application-0.2.0/unifi-network-application-0.2.0.tgz
     version: 0.2.0
-generated: "2026-12-03T09:07:10.246874079Z"
+generated: "2026-12-11T07:48:47.087118082Z"
