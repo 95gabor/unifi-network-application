@@ -11,7 +11,7 @@ image:
   tag: ""
   # Multi-arch (OCI index) digest of the appVersion image. Only applied when `tag` is empty,
   # so a custom tag is never combined with a mismatching digest. Set to "" to disable.
-  digest: "sha256:6894641535ce0f052802fa9090789601148f1854fc9a147d88fd7018960f1fc2"
+  digest: "sha256:cddabd63d5a1a4f11f476e26e889b679b368131b968047a26d4b81cc3c513f91"
 
 imagePullSecrets: []
 
